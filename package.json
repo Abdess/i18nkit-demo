@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@abdess76/i18nkit": "^1.0.5",
-    "@angular/build": "^21.2.34",
+    "@angular/build": "^22.3.2",
     "@angular/cli": "^21.2.34",
     "@angular/compiler-cli": "^21.2.25",
     "prettier": "^3.7.4",
